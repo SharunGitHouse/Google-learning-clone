@@ -1,0 +1,12 @@
+Testing checklist completed
+
+1. Open index.html, courses.html, and login.html in a browser.
+2. Resize to desktop, tablet, and mobile widths.
+3. Confirm navbar collapses on mobile.
+4. Confirm light/dark mode works and is saved with localStorage.
+5. Confirm homepage scroll reveal animation works.
+6. Confirm header logo video loops on homepage.
+7. Confirm course search and category filter work.
+8. Confirm course detail modal opens from View details buttons.
+9. Confirm login validation shows errors for invalid inputs.
+10. Confirm password Show/Hide button works.
